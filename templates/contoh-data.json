@@ -1,0 +1,40 @@
+{
+  "_catatan": "Contoh format data untuk diisi ke eKinerja. Ganti semua isi dengan data nyata milik Anda.",
+  "skp": {
+    "skpId": "(terdeteksi otomatis; atau isi 32 hex dari URL /skp/<id>)",
+    "periode": {
+      "tw": 3,
+      "periodId": "(terdeteksi otomatis dari: node ekinerja.mjs periods)"
+    }
+  },
+  "rencana_aksi": [
+    {
+      "rhk": 1,
+      "indikator": "Nama indikator pertama",
+      "aksi": [
+        { "aksi_ke": 1, "deskripsi": "Kegiatan konkret pertama (maks 255 karakter)", "target": "Target terukur (MAKS 45 karakter)" }
+      ]
+    },
+    {
+      "rhk": 2,
+      "indikator": "Nama indikator kedua",
+      "aksi": [
+        { "aksi_ke": 1, "deskripsi": "Kegiatan konkret kedua", "target": "100% dokumen tersusun" }
+      ]
+    }
+  ],
+  "realisasi": [
+    {
+      "indikator": "Nama indikator pertama",
+      "realisasi": "Capaian berangka dan perbandingannya dengan target (MAKS 60 karakter, mis. 'Indeks SPBE 1,72, melampaui target 1,7')",
+      "sumber_data": "Laporan/Dokumen milik sendiri, sebut unit dan periode (maks 255 karakter)"
+    }
+  ],
+  "bukti_dukung": [
+    {
+      "indikator": "Nama indikator pertama",
+      "nama": "Nama bukti dukung (maks 255 karakter)",
+      "link": "https://drive.google.com/... (maks 600 karakter, dapat dibuka atasan)"
+    }
+  ]
+}
